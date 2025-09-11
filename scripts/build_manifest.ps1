@@ -22,7 +22,7 @@ $Data.files = Get-ChildItem -Path $FileBase -Recurse -File
     | Resolve-Path -Relative -RelativeBasePath $FileBase
     | ForEach-Object -Process { $_.Replace("\", "/") }
 
-$ScriptTypes = @("suitelet")
+$ScriptTypes = @("suitelet", "usereventscript")
 
 Get-ChildItem -Path $ObjectBase -Recurse -File
     | Where-Object -FilterScript { $_.Extension -eq ".xml" }
