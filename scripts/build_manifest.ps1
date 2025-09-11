@@ -3,6 +3,7 @@ Write-Host "Building Install Manifest"
 $SDFManifest = New-Object -TypeName System.Xml.XmlDocument
 $SDFManifest.Load(".\src\manifest.xml")
 $ProjectName = $SDFManifest.SelectSingleNode("manifest/projectname").InnerText
+Write-Host $ProjectName
 
 $FileBase = ".\src\FileCabinet"
 $ObjectBase = ".\src\Objects"
